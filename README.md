@@ -21,3 +21,5 @@ Python (pandas, SQLAlchemy), SQL Server, Power BI, DAX
 
 ## Dataset
 [Olist dataset on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+- [Power BI dashboard file (.pbix)](https://drive.google.com/file/d/1MH6o5PeO_Sn6xtIA6MLtLPlk0su81ktJ/view?usp=sharing)
